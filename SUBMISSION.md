@@ -1,42 +1,19 @@
-# LIZI 搬运模组的提交信息表
+# Folia 市场提交信息
 
-> **作者已同意上架 Folia 官方模组市场。** LIZI 作者（woshi32s）确认：可以公开到 GitHub，也可以提交到官方市场，标注来源即可。每个模组开一个 issue，正文直接用 `lizi/<模组 id>.md`，模板里已经填好 id、目录、描述、权限、许可证和截图路径。
->
-> 截图必须**直接把 `lizi-mods/<模组 id>/preview.jpg` 拖进 issue 表单的「运行截图」框上传**，外部链接不算。不要一次把所有模组塞进一个 issue。
+| 字段 | 内容 |
+| --- | --- |
+| 标题 | `[模组提交] LIZI 歌词动画合集` |
+| 模组 ID | `lizi-mods` |
+| 源码仓库 | [submergepsc/lizi-mods](https://github.com/submergepsc/lizi-mods) |
+| 版本 | `v1.0.0` |
+| 模组目录 | `lizi-mods` |
+| 渠道 | 正式发布 |
+| 分类 | 歌词动画 |
+| 权限 | 无。动画使用随包提供的形态和 Folia 的歌词、时钟及音频频段。 |
+| 许可 | 桥接代码使用 AGPL-3.0。原版 LIZI 形态按作者授权在 GitHub 和 Folia 官方市场发布，保留来源署名。 |
 
-每个模组一个 issue，标题 `[模组提交] <名字>`，正文用 `lizi-template.md` 替换占位符。
+启用「LIZI 歌词动画合集」后，Folia 的歌词动画列表会提供全部 21 个样式，每个样式都有独立的不透明度和强调色。落日公路和体素街机自带场景背景，纸页快闪使用歌曲提供的逐词时间。需要 Folia 桌面版 0.8.0 或更新版本。
 
-| 模组 id | 形态 | 背景处理 | issue 标题 |
-| --- | --- | --- | --- |
-| lizi-001-particles | 001 粒子歌词 | 去黑底（screen） | `[模组提交] LIZI 001 粒子歌词` |
-| lizi-002-starfield | 002 星际歌词 | 去黑底 | `[模组提交] LIZI 002 星际歌词` |
-| lizi-010-embers | 010 余烬 | 去黑底 | `[模组提交] LIZI 010 余烬` |
-| lizi-031-cube | 031 CSS 立方体 | 去黑底 | `[模组提交] LIZI 031 CSS 立方体` |
-| lizi-067-etch | 067 电蚀刻痕 | 去黑底 | `[模组提交] LIZI 067 电蚀刻痕` |
-| lizi-083-frost | 083 霜花结晶 | 去黑底 | `[模组提交] LIZI 083 霜花结晶` |
-| lizi-099-bioluma | 099 生物荧光 | 去黑底 | `[模组提交] LIZI 099 生物荧光` |
-| lizi-510-blockwall | 510 积木字墙 | 去黑底 | `[模组提交] LIZI 510 积木字墙` |
-| lizi-542-thunderhead | 542 雷暴云砧 | 去黑底（整幅场景） | `[模组提交] LIZI 542 雷暴云砧` |
-| lizi-552-rainpavilion | 552 烟雨江南 | 去黑底（整幅场景） | `[模组提交] LIZI 552 烟雨江南` |
-| lizi-559-highway | 559 落日公路 | 保留场景背景 | `[模组提交] LIZI 559 落日公路` |
-| lizi-561-popart | 561 波普网点 | 去黑底（整幅场景） | `[模组提交] LIZI 561 波普网点` |
-| lizi-563-arcade | 563 体素街机 | 保留场景背景 | `[模组提交] LIZI 563 体素街机` |
-| lizi-582-tunnel | 582 隧道远光 | 去黑底（整幅场景） | `[模组提交] LIZI 582 隧道远光` |
-| lizi-604-noir | 604 黑色电影 | 去黑底（整幅场景） | `[模组提交] LIZI 604 黑色电影` |
-| lizi-614-portal | 614 非欧传送门 | 去黑底（整幅场景） | `[模组提交] LIZI 614 非欧传送门` |
-| lizi-617-underwater | 617 水底教室 | 去黑底（整幅场景） | `[模组提交] LIZI 617 水底教室` |
-| lizi-621-overpass | 621 末日高架 | 去黑底（整幅场景） | `[模组提交] LIZI 621 末日高架` |
-| lizi-628-paperflash | 628 纸页快闪（优化版） | 自带纸张背景 | `[模组提交] LIZI 628 纸页快闪` |
-| lizi-629-motionpath | 629 运动路径 | 去黑底 | `[模组提交] LIZI 629 运动路径` |
-| lizi-631-startrack | 631 星轨跟拍 | 去黑底 | `[模组提交] LIZI 631 星轨跟拍` |
+按「模组提交」表单提交这一份清单，并将合集在 Folia 中运行的截图直接上传到「运行截图」字段。市场卡片使用清单中的 `preview.jpg`。维护者审查并签名后，合集即可通过市场安装。[官方模组提交表单](https://github.com/chthollyphile/folium-compound/issues/new?template=mod-submission.yml)
 
-## 占位符
-
-- `{{MOD_ID}}`：上表的模组 id
-- `{{FORM_NAME}}`：如 `LIZI 001 粒子歌词`
-- `{{STAGE_NAME}}`：如 `粒子歌词`
-- `{{BACKGROUND_NOTE}}`：按上表写「去掉黑底，用 screen 叠加在 Folia 背景上」，或「保留形态自己的场景背景，关闭宿主背景层」
-
-## 截图
-
-每个模组目录里的 `preview.jpg` 就是形态实际运行截图（1280×720）。提交时直接拖进表单的「运行截图」框，不要用外部链接。
+原移植仓库记录了 LIZI 作者的授权，原版形态来源和桥接署名也随安装包提供。[原移植仓库授权说明](https://github.com/furry-maimai-fork/lizi-mods#许可) · [LIZI / liziair](https://github.com/woshi32s/liziair)

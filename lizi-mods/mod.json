@@ -1,0 +1,11 @@
+{
+  "folium": 1,
+  "id": "lizi-mods",
+  "name": "LIZI 歌词动画合集",
+  "version": "1.0.0",
+  "author": "furry-maimai-fork",
+  "description": "一次安装即可使用 LIZI 的 21 个歌词动画。每个样式都可以单独设置不透明度和强调色。",
+  "client": "client.mjs",
+  "preview": "preview.jpg",
+  "folia": ">=0.8.0"
+}
